@@ -1,3 +1,5 @@
+> 🌐 **9号造物（Maker9）**：[产品介绍与最新版下载](https://maker9.cn/products/bambu3dassoc/) · [博客首页](https://maker9.cn/) · [留言联系](https://maker9.cn/contact)
+
 <div align="center">
 
 <img src="resources/app_preview.png" width="120" alt="Bambu 3D 文件关联管理器">
